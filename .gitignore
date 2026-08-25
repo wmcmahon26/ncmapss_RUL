@@ -1,0 +1,38 @@
+# ---------------------------------------------------------------------------
+# Datasets — NEVER commit these. The N-CMAPSS .h5 files are ~2-4 GB EACH
+# (~29 GB total). Git cannot handle them and a push will fail or wedge the repo.
+# Download instructions belong in the README instead.
+# ---------------------------------------------------------------------------
+*.h5
+*.hdf5
+
+# Derived data produced by the pipeline (regenerate by re-running the scripts)
+*.parquet
+[Dd]ata/*.csv
+
+# Trained models
+*.joblib
+*.pkl
+
+# Keep the figures the README displays
+![Pp]lots/*.png
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Editors / OS
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
